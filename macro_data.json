@@ -3136,7 +3136,7 @@
       "f1": -0.14,
       "f2": -1.37,
       "f3": -0.45,
-      "f4": 0.8,
+      "f4": -0.3,
       "f5": 1.63
     },
     "US_summary": {
@@ -3154,15 +3154,15 @@
       "safe_regime_label": "중립 바벨형 (초단기채/MMF 50% · 중장기채 50%)"
     },
     "KR_summary": {
-      "score": -0.17,
+      "score": 0.05,
       "kill": false,
       "hysteresis_band": false,
-      "weight": 46.6,
-      "target_raw_weight": 46.6,
-      "weight_core_floor": 46.6,
+      "weight": 53.8,
+      "target_raw_weight": 51.0,
+      "weight_core_floor": 51.0,
       "weight_step": 55.0,
-      "cash": 53.4,
-      "rebalance_action": true,
+      "cash": 46.2,
+      "rebalance_action": false,
       "safe_short_share_pct": 50.0,
       "safe_long_share_pct": 50.0,
       "safe_regime_label": "중립 바벨형 (초단기채/MMF 50% · 중장기채 50%)"
@@ -3181,6 +3181,71 @@
         "f3_label": "교역조건(구리/유가 60d): -8.6%",
         "f4_label": "국내 크레딧 스트레스(BBB-/CP): 4.40%",
         "f5_label": "KOSPI 확정 PBR: 0.75배 (B/M 1.33)"
+      }
+    }
+  },
+  {
+    "date": "2026-12-21 (Auto DB Sync)",
+    "iso_date": "2026-12-21",
+    "updated_at": "2026-12-21 10:29 KST",
+    "rolling_window_days": 365,
+    "engine_version": "v2.1 (Level+Momentum Hybrid / Hard Crisis Gate / Self-Healing DB)",
+    "US": {
+      "f1": -0.95,
+      "f2": 0.21,
+      "f3": 1.76,
+      "f4": 0.25,
+      "f5": -0.92
+    },
+    "KR": {
+      "f1": -0.12,
+      "f2": -1.3,
+      "f3": -0.25,
+      "f4": 0.8,
+      "f5": 1.61
+    },
+    "US_summary": {
+      "score": 0.35,
+      "kill": false,
+      "hysteresis_band": false,
+      "weight": 56.8,
+      "target_raw_weight": 57.0,
+      "weight_core_floor": 57.0,
+      "weight_step": 55.0,
+      "cash": 43.2,
+      "rebalance_action": false,
+      "safe_short_share_pct": 50.0,
+      "safe_long_share_pct": 50.0,
+      "safe_regime_label": "중립 바벨형 (초단기채/MMF 50% · 중장기채 50%)"
+    },
+    "KR_summary": {
+      "score": -0.12,
+      "kill": false,
+      "hysteresis_band": false,
+      "weight": 47.6,
+      "target_raw_weight": 47.6,
+      "weight_core_floor": 47.6,
+      "weight_step": 55.0,
+      "cash": 52.4,
+      "rebalance_action": true,
+      "safe_short_share_pct": 50.0,
+      "safe_long_share_pct": 50.0,
+      "safe_regime_label": "중립 바벨형 (초단기채/MMF 50% · 중장기채 50%)"
+    },
+    "levels": {
+      "US": {
+        "f1_label": "TIPS 10Y: 2.86% (60d -0.04%p)",
+        "f2_label": "EPS 모멘텀(XLY/XLP 60d): -0.4%",
+        "f3_label": "순유동성: $5.90T (YoY +3.5%)",
+        "f4_label": "HY OAS: 3.71% (60d 괴리 +0.29%p)",
+        "f5_label": "ERP 안전마진 프록시: +1.86%p"
+      },
+      "KR": {
+        "f1_label": "원/달러: 1,325.3원 (60d 이격 -0.79%)",
+        "f2_label": "일평균 수출·반도체 모멘텀: -20.3%",
+        "f3_label": "교역조건(구리/유가 60d): -4.1%",
+        "f4_label": "국내 크레딧 스트레스(BBB-/CP): 4.40%",
+        "f5_label": "KOSPI 확정 PBR: 0.75배 (B/M 1.32)"
       }
     }
   }
